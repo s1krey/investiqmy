@@ -17,7 +17,7 @@ api.interceptors.response.use(
   (error) => {
     if (axios.isAxiosError(error) && error.response?.status === 401) {
       storage.clearSession();
-      window.location.assign('/login');
+      window.location.assign(`${import.meta.env.BASE_URL}login`);
     }
     return Promise.reject(error);
   },

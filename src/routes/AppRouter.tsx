@@ -6,7 +6,7 @@ import { privateRoutes, publicRoutes } from './routes';
 
 export function AppRouter() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '') || '/'}>
       <Routes>
         <Route element={<PublicRoute />}>
           {publicRoutes.map((r) => (
