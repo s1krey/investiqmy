@@ -17,8 +17,6 @@ export const LogoutModal: React.FC<LogoutModalProps> = ({ isOpen, onClose }) => 
 
   const handleLogoutConfirm = () => {
 
-    sessionStorage.clear();
-
     dispatch(logout());
 
     onClose();

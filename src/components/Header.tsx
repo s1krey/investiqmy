@@ -10,6 +10,8 @@ const Header = () => {
   const [isLogoutModalOpen, setIsLogoutModalOpen] = useState(false);
   const registeredUser = useAppSelector((state) => state.auth.user);
 
+  const nickname = registeredUser?.name.trim() ?? "";
+
   return (
     <>
       <header className={styles.header}>
@@ -24,8 +26,10 @@ const Header = () => {
 
         <div className={styles.side__user}>
           <div className={styles.user__wrapper}>
-            <div className={styles.user__img}>U</div>
-            {registeredUser?.name || "User name"}
+            <div className={styles.user__img} aria-hidden="true">
+              {Array.from(nickname)[0]?.toLocaleUpperCase()}
+            </div>
+            <span className={styles.nickname} title={nickname}>{nickname}</span>
           </div>
         
           <div className={styles.line}></div>

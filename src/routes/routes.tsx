@@ -1,7 +1,6 @@
 import type { ReactElement } from 'react';
 import { PATHS } from './paths';
-import LoginPage from '@/components/LoginPage';
-import RegisterPage from '@/components/RegisterPage';
+import AuthPage from '@/components/AuthPage';
 import DashboardPage from '@/pages/DashboardPage';
 import ReportsPage from '@/pages/ReportsPage';
 
@@ -11,8 +10,8 @@ interface AppRoute {
 }
 
 export const publicRoutes: AppRoute[] = [
-  { path: PATHS.login, element: <LoginPage /> },
-  { path: PATHS.register, element: <RegisterPage /> },
+  { path: PATHS.login, element: <AuthPage /> },
+  { path: PATHS.register, element: <AuthPage /> },
 ];
 
 export const privateRoutes: AppRoute[] = [

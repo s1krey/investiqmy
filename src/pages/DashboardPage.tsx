@@ -22,7 +22,7 @@ function DashboardPage() {
   );
 
   return (
-    <main className="mx-auto max-w-6xl px-6 py-8">
+    <main className="page__transition mx-auto max-w-6xl px-6 py-8">
       <BalanceBar />
 
       <div className="mt-6">

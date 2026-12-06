@@ -82,7 +82,7 @@ function ReportsPage() {
   }
 
   return (
-    <main className="reports-page">
+    <main className="page__transition reports-page">
       <div className="reports-toolbar">
         <Link className="back-link" to="/dashboard">
           <span aria-hidden="true">←</span>
